@@ -1,7 +1,7 @@
 # Testen 
 
 ### WCAG Audit 
-De website die ik met lighthouse heb getest [Uniqlo](https://www.uniqlo.com/nl/en/home)
+De website die ik met lighthouse heb getest is [Uniqlo](https://www.uniqlo.com/nl/en/home)
 
 ## Lighthouse Accessibility Test
 <img width="473" alt="Screenshot 2023-10-16 at 14 06 00" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/e3b2abd4-ef88-4ddb-aa19-61d170db6c1f">
