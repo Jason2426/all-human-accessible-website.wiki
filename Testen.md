@@ -3,24 +3,37 @@
 ### WCAG Audit 
 De website die ik met lighthouse heb getest [Uniqlo](https://www.uniqlo.com/nl/en/home)
 
+## Lighthouse Accessibility Test
 <img width="473" alt="Screenshot 2023-10-16 at 14 06 00" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/e3b2abd4-ef88-4ddb-aa19-61d170db6c1f">
 
 ### Name and labels 
 
 * Buttons do not have a accessible name 
 
-Buttons hebben geen toegankelijke namen, screenreaders zullen het op lezen als 'button'. Voor mensen die afhankelijk zijn van de screenreader zal de site ongebruikelijk zijn. 
+Screenreaders zullen de buttons zonder naam oplezen als 'button'. Voor mensen die afhankelijk zijn van de screenreader zal de site ongebruikelijk zijn en de gebruiker heeft geen idee waar de button dan voor is.
 
-Oplossing : Namen van de buttons veranderen naar iets zodat de site te gebruiken is voor mensen die door sites navigeren met de screenreader. 
+Oplossing : Bijpassende namen aan de buttons geven zodat de gebruiker weet waarvoor de button er is. 
 
 
 * Images do not have a [alt] attribute 
+
+Bij dit geval zal de screenreader niet goed beschrijven wat voor image er op de site staat, waardoor bijvoorbeeld een visueel gehandicapte niet weet wat er op de site staat. 
+
+Oplossing : Een bijpassende tekst als alt attribuut toevoegen zodat de gebruiker weet wat er op de site staat. 
 
 ### Best practices 
 
 * Disabling zooming is problematic for users with low vision who rely on screen magnification to properly see the contents of a web page.
 
+Alleen op de homepage kun je niet inzoomen, op de rest van de pagina's wel. 
+
+Oplossing : Gebruikers kunnen laten in en uit zoomen op alle paginas, bij dit geval ook de homepage.
+
 ### Contrast 
 
 * Background and foreground colors do not have a sufficient contrast ratio.
+
+Er is een bepaalde ratio waaraan iedere website zou moeten voldoen zodat alles leesbaar is voor bijna iedreen, dit heeft te maken met contrasten van de achtergrondkleur en de tekst kleur. De ratio moet minimaal 4:5:1 zijn voor kleine tekst en 3:1 voor grotere tekst. 
+
+Oplossing : Kleur contrast aanpassen. Tekstkleur of achtergrondkleur.
 
