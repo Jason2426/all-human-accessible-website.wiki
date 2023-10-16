@@ -33,7 +33,7 @@ Oplossing : Gebruikers kunnen laten in en uit zoomen op alle paginas, bij dit ge
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 
-Er is een bepaalde ratio waaraan iedere website zou moeten voldoen zodat alles leesbaar is voor bijna iedreen, dit heeft te maken met contrasten van de achtergrondkleur en de tekst kleur. De ratio moet minimaal 4:5:1 zijn voor kleine tekst en 3:1 voor grotere tekst. 
+Er is een bepaalde ratio waaraan iedere website zou moeten voldoen zodat alles leesbaar is voor bijna iedereen, dit heeft te maken met contrasten van de achtergrondkleur en de tekst kleur. De ratio moet minimaal 4:5:1 zijn voor kleine tekst en 3:1 voor grotere tekst. 
 
 Oplossing : Kleur contrast aanpassen. Tekstkleur of achtergrondkleur.
 
