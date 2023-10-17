@@ -1,4 +1,4 @@
-# Testen 
+# Testfases
 
 ### WCAG Audit 
 De website die ik met lighthouse heb getest is [Uniqlo](https://www.uniqlo.com/nl/en/home)
