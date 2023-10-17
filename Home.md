@@ -4,7 +4,7 @@ Welcome to the all-human-accessible-website wiki 🌏
 > Hier kun je alles lezen over mijn analyse.
 
 [Ontwerp 🎨 ](https://github.com/Jason2426/all-human-accessible-website/wiki/Ontwerp)
-> Hier kun je mijn ideeen, schetsen en ontwerpen in Figma zien.
+> Hier kun je mijn ideeen, schetsen en ontworpen wireframes in Figma zien.
 
 [Bouwen 🛠️ ](https://github.com/Jason2426/all-human-accessible-website/wiki/Bouwen)
 > Hier kun je een aantal van mijn gekozen code conventies lezen, code zien en hoe het allemaal is verlopen. 
