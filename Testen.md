@@ -6,6 +6,7 @@ De website die ik met lighthouse heb getest is [Uniqlo](https://www.uniqlo.com/n
 ## Lighthouse Accessibility Test
 <img width="473" alt="Screenshot 2023-10-16 at 14 06 00" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/e3b2abd4-ef88-4ddb-aa19-61d170db6c1f">
 
+## Verbeteringen ❌ 
 ### Name and labels 
 
 * Buttons do not have a accessible name 
@@ -36,4 +37,13 @@ Oplossing : Gebruikers kunnen laten in en uit zoomen op alle paginas, bij dit ge
 Er is een bepaalde ratio waaraan iedere website zou moeten voldoen zodat alles leesbaar is voor bijna iedereen, dit heeft te maken met contrasten van de achtergrondkleur en de tekst kleur. De ratio moet minimaal 4:5:1 zijn voor kleine tekst en 3:1 voor grotere tekst. 
 
 Oplossing : Kleur contrast aanpassen. Tekstkleur of achtergrondkleur.
+
+### Goede uitkomsten ✅ 
+
+* <html> element has a [lang] attribute
+
+Als de site geen 'lang' attribuut zou hebben dan gaat de screenreader ervan uit dat de standaardtaal de gekozen taal is van de screenreader. Als de pagina niet in de standaardtaal is van de screenreader dan is er een mogelijkheid dat het de tekst niet goed kan oplezen. 
+
+
+
 
