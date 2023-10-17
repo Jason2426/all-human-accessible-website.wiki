@@ -42,7 +42,13 @@ Oplossing : Kleur contrast aanpassen. Tekstkleur of achtergrondkleur.
 
 * <html> element has a [lang] attribute
 
-Als de site geen 'lang' attribuut zou hebben dan gaat de screenreader ervan uit dat de standaardtaal de gekozen taal is van de screenreader. Als de pagina niet in de standaardtaal is van de screenreader dan is er een mogelijkheid dat het de tekst niet goed kan oplezen. 
+> Als de site geen 'lang' attribuut zou hebben dan gaat de screenreader ervan uit dat de standaardtaal de gekozen taal is van de screenreader. Als de pagina niet in de standaardtaal is van de screenreader dan is er een mogelijkheid dat het de tekst niet goed kan oplezen. 
+
+* Heading elements appear in a sequentially-descending order
+
+> Geeft een semantische structuur weer, maakt de site beter navigeerbaar en maakt het makkelijker te begrijpen voor ondersteunende technologieen zoals screenreaders, keyboards en eyetrackers.
+
+
 
 
 
