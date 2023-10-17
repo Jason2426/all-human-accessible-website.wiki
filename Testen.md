@@ -105,7 +105,7 @@ Oplossing : Kleur contrast aanpassen. Tekstkleur of achtergrondkleur.
 
 ## Conclusie 
 
-Er is genoeg ruimte voor verbeteringen maar voor mensen 
+Er is genoeg ruimte voor verbeteringen maar voor mensen met een visuele beperking is de site nog oke te gebruiken
 
  
 
