@@ -22,7 +22,7 @@ Dashboard, inloggen met account.
 
 Hoe kom je er? (calculator)
 
-Formulier invullen die scores samenvat bijvoorbeeld en laat zien met een credit score. 
+Formulier invullen die scores samenvat bijvoorbeeld en laat zien met een credit score (goed of slecht) 
 
 Dashboard home : inzicht handprint / footprint
 
