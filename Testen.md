@@ -4,6 +4,7 @@ Ik ben in deze sprint weer vanaf scratch begonnen met het project en dus ook met
 
 
 Dit is het kleurenpalet dat ik heb gebruikt voor mijn design, alle tekst, labels en iconen worden de laatste kleur in het palet (#1E1E20)
+
 <img width="758" alt="Screenshot 2023-10-18 at 21 18 43" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/5e2a69dd-29fb-4332-8355-c468714c0cf0">
 
 
