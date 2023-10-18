@@ -14,6 +14,17 @@ Feedback Opdrachtgever
 
 Tijdens de eerste sprint review met Michel (de opdrachtgever) hebben we feedback gekregen en het kwam er eigenlijk op neer dat ik misschien te ver vooruit heb gedacht kwa ideeen en terug moet naar de basis. Het doel van de site nogmaals is dat de gebruiker in een opslag kan zien hoe die er voor staat met zijn hand en footprint. Een leuke toevoeging voor later zou kunnen zijn dat de gebruiker doelen gaat stellen en tips krijgt om zijn handprint te vergroten en footprint te verminderen. 
 
+> Ontwerp een webapplicatie waarmee een relatief klein bedrijf (tot ongeveer 100 man personeel) op een makkelijke, leuke manier geholpen wordt om zijn eigen handprint en footprint inzichtelijk te maken. De feitelijke situatie moet zo goed mogelijk worden gevisualiseerd.
+
+### Dashboard 
+
+Dashboard, inloggen met account. 
+
+Hoe kom je er? (calculator)
+
+Dashboard home : inzicht handprint / footprint
+
+
 
 
 
