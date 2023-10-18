@@ -1,1 +1,1 @@
-> Test
+> Contrast checker test 
