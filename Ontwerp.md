@@ -8,7 +8,7 @@ Ik ben begonnen met het samenstellen van een kleurenpalet, iets wat ik niet heb 
 > De kleuren die ik ga gebruiken in het design. 
 <img width="758" alt="Screenshot 2023-10-18 at 21 18 43" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/e3c02dcd-90f8-4b91-b6b4-2c03efbbc563">
 
-> Site die mij heeft geholpen met het kiezen van de kleuren (https://www.colorhexa.com/c9ebea)
+> Site die mij heeft geholpen met het kiezen van de kleuren (https://www.colorhexa.com/c9ebea), op de site staat ook een Color Blindness Simulator
 
 ### 
 
