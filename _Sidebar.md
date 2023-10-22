@@ -6,7 +6,7 @@
 
 [2. Ontwerpen 🎨](https://github.com/Jason2426/all-human-accessible-website/wiki/Ontwerp)
 
-[3. Bouwen 👨‍💻] (https://github.com/Jason2426/all-human-accessible-website/wiki/Bouwen)
+[3. Bouwen 👨‍💻](https://github.com/Jason2426/all-human-accessible-website/wiki/Bouwen)
 
 [4. Integreren 🛫]()
 
