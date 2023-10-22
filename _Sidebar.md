@@ -1,1 +1,1 @@
-sidebar
+[Analyse](https://github.com/Jason2426/all-human-accessible-website/wiki/Analyse)
