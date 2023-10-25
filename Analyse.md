@@ -26,7 +26,13 @@ Formulier invullen die scores samenvat bijvoorbeeld en laat zien met een credit 
 
 Dashboard home : inzicht handprint / footprint
 
+### Change of plans 
 
+Paginas met vragen per stakeholder op een leuke manier. En daarna naar dashboard.
+
+[Suggesties van Michel.pdf](https://github.com/Jason2426/all-human-accessible-website/files/13169756/Suggesties.van.Michel.pdf)
+
+1 pagina per vraag? (voorbeeld DuoLingo) of alle vragen per stakeholder op een pagina? 
 
 
 
