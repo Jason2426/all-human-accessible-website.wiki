@@ -16,15 +16,6 @@ Tijdens de eerste sprint review met Michel (de opdrachtgever) hebben we feedback
 
 > Ontwerp een webapplicatie waarmee een relatief klein bedrijf (tot ongeveer 100 man personeel) op een makkelijke, leuke manier geholpen wordt om zijn eigen handprint en footprint inzichtelijk te maken. De feitelijke situatie moet zo goed mogelijk worden gevisualiseerd.
 
-### Dashboard 
-
-Dashboard, inloggen met account. 
-
-Hoe kom je er? (calculator)
-
-Formulier invullen die scores samenvat bijvoorbeeld en laat zien met een credit score (goed of slecht) 
-
-Dashboard home : inzicht handprint / footprint
 
 ### Change of plans 
 
@@ -33,6 +24,15 @@ Paginas met vragen per stakeholder op een leuke manier. En daarna naar dashboard
 [Suggesties van Michel.pdf](https://github.com/Jason2426/all-human-accessible-website/files/13169756/Suggesties.van.Michel.pdf)
 
 1 pagina per vraag? (voorbeeld DuoLingo) of alle vragen per stakeholder op een pagina? en hoe kun je vragen op een leuke manier stellen aan de gebruiker zodat die ook zijn aandacht behoud.
+
+### De website 
+
+* Homepagina 
+
+* Pagina's met de vragen voor de gebruiker om uiteindelijk een inzicht te geven. 
+
+* Dashboard met de informatie samengevat uit de antwoorden. 
+
 
 
 
