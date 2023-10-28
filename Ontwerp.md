@@ -14,7 +14,7 @@ Zie hieronder mijn eerste nieuwe designs van de eerste week in de nieuwe sprint.
 
 <img width="1618" alt="Screenshot 2023-10-22 at 14 49 48" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/c04cdb8e-8ed9-409f-868d-8dc2d4b1407e">
 
-> In Figma staan de laatst bewerkte designs onder verschillende paginas. [Figma H&F Calculator](https://www.figma.com/file/vUzuz4iWYG415n0JXSnQE8/Hand-%26-Footprint-Calculator?type=design&node-id=486%3A363&mode=design&t=oMfgM1WsKBjj2o4z-1)
+> In Figma staan de laatst bewerkte designs onder verschillende paginas. [Figma Link](https://www.figma.com/file/vUzuz4iWYG415n0JXSnQE8/Hand-%26-Footprint-Calculator?type=design&node-id=486%3A363&mode=design&t=oMfgM1WsKBjj2o4z-1)
 
 
 
