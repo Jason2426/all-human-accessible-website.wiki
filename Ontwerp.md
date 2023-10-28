@@ -1,6 +1,6 @@
 ## Alles over de ontwerpfase van sprint 3 
 
-Na de feedback van de opdrachtgever (Michel) ben ik vanaf scratch begonnen omdat hij zei dat mijn design misschien al te ver uit was gedacht en ik terug moest naar de basis. Ook zelf was ik niet tevreden over het design dus heb ik besloten om overnieuw te beginnen. 
+Na de feedback van de opdrachtgever (Michel) ben ik vanaf scratch begonnen omdat hij zei dat mijn design misschien al te ver uit was gedacht en ik terug moest naar de basis. Ook zelf was ik niet helemaal tevreden over het design dus heb ik besloten om overnieuw te beginnen. 
 
 Handig voor het kiezen van kleuren > (https://www.colorhexa.com/c9ebea), op de site staat ook een Color Blindness Simulator.
 
