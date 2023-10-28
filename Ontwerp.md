@@ -8,7 +8,7 @@ Bij het ontwerpen van de opdracht ben ik er achter gekomen dat het altijd handig
 
 Zie hieronder mijn eerste nieuwe designs van de eerste week in de nieuwe sprint. 
 
-### Design/Ideeen
+## Design/Ideeen
 
 <img width="1618" alt="Screenshot 2023-10-22 at 15 02 27" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/5de384d8-a350-4441-9c69-c30878dfa890">
 
@@ -16,6 +16,9 @@ Zie hieronder mijn eerste nieuwe designs van de eerste week in de nieuwe sprint.
 
 > In Figma staan de laatst bewerkte designs onder verschillende paginas. [Figma Link](https://www.figma.com/file/vUzuz4iWYG415n0JXSnQE8/Hand-%26-Footprint-Calculator?type=design&node-id=486%3A363&mode=design&t=oMfgM1WsKBjj2o4z-1)
 
+### Calculator pages met vragen 
+
+>H
 
 
 
