@@ -14,3 +14,5 @@ Welcome to the all-human-accessible-website wiki 🌏
 
 [Testen ✅ ](https://github.com/Jason2426/all-human-accessible-website/wiki/Testen)
 > Hier kun je zien hoe ik de website heb getest, waaronder de responsivness en de toegankelijkheid ervan. 
+
+[Sprint review 2 🥈](https://github.com/Jason2426/all-human-accessible-website/wiki/Feedback-Sprintreview-2)
