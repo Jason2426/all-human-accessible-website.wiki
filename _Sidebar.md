@@ -12,4 +12,4 @@
 
 ### [5. Testen 🧪](https://github.com/Jason2426/all-human-accessible-website/wiki/Testen)
 
-### [Feedback Sprintreview](https://github.com/Jason2426/all-human-accessible-website/wiki/Feedback-Sprintreview-2)
+### [Feedback Sprint review 2](https://github.com/Jason2426/all-human-accessible-website/wiki/Feedback-Sprintreview-2)
