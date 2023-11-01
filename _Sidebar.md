@@ -8,7 +8,7 @@
 
 ### [3. Bouwen 👨‍💻](https://github.com/Jason2426/all-human-accessible-website/wiki/Bouwen)
 
-### [4. Integreren 🛫]()
+### [4. Integreren 🛫](https://github.com/Jason2426/all-human-accessible-website/wiki/Bouwen)
 
 ### [5. Testen 🧪](https://github.com/Jason2426/all-human-accessible-website/wiki/Testen)
 
