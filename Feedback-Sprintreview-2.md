@@ -8,7 +8,7 @@ Invullen: 1 tot 5 score – daarna SDG’s
 
 * Openingsscherm > Stakeholders uitleg scherm > Per stakeholder een lijst van belangrijke klanten > (per klant of leverancier per SDG een score opgeven. (Anna)
 
-* 1 onderdeel helemaal goed uitwerken in plaats van meerdere onderdelen maar minder goede uitwerking.
+* 1 onderdeel helemaal goed uitwerken in plaats van meerdere onderdelen maar minder goede uitwerkingen.
 
 * Geen prototype met alle functies! Het beste is als 1 onderdeel perfect uitwerken.
 
