@@ -20,7 +20,7 @@ Zie hieronder mijn eerste nieuwe designs van de eerste week in de nieuwe sprint(
 
 Zie hieronder mijn laatst bijgewerkte designs van de derde week in sprint(3)
 
-> Ik heb in dit design gekozen voor een wat donkere kleur omdat dit gegarandeerd minder energie vergt op een apparaat als een witte achtergrond. Ik vind het zelf ook veel fijner lezen als de achtergrond donker is in de plaats van wit en andere medestudenten vinden dit ook.
+> Ik heb in dit design gekozen voor een donkere achtergrond bijna zwart omdat het energiebesparend is en dat het ook mooi aansluit op het onderwerp van dit project Handprint & Footprint.
 
 <img width="1618" alt="Screenshot 2023-10-30 at 17 15 40" src="https://github.com/Jason2426/all-human-accessible-website/assets/143999883/da59601b-0a97-4ca3-8e47-ad6d75fce2d3">
 
