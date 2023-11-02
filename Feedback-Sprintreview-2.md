@@ -1,6 +1,6 @@
 ## Feedback Michel 11/2/2023
 
-De opdrachtgever heeft gezegd dat er goede voortgang is geboekt en er mooie designs zijn gemaakt waaronder die van mij en twee andere. Hij merkte dat we paginas hadden gemaakt zonder het besef over hoe gebruikers de website echt zouden ervaren/gebruiken, dus stelde hij voor dat we eerst een userflow zouden maken. 
+De opdrachtgever heeft gezegd dat er goede voortgang is geboekt en er mooie designs zijn gemaakt waaronder die van mij en twee andere. Hij merkte dat we pagina's hadden gemaakt zonder het besef over hoe gebruikers de website echt zouden ervaren/gebruiken, dus stelde hij voor dat we eerst een userflow zouden maken. 
 
 > Zie hieronder de feedback punten die we als groep hebben gekregen.
 
